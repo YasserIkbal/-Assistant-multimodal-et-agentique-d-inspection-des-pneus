@@ -1,0 +1,8 @@
+{
+ "questions": 984,
+ "skipped_no_positive_in_pool": 107,
+ "triples_train": 528,
+ "triples_val": 109,
+ "triples_test": 240,
+ "triples_total": 877
+}

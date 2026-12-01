@@ -1,0 +1,9 @@
+{
+  "_comment": "Utilisateurs FICTIFS de démonstration. Les jetons sont des valeurs de développement : à remplacer en déploiement (secrets injectés à l'exécution).",
+  "users": [
+    {"user_id": "tech_casa", "name": "Technicien Casablanca (fictif)", "groups": ["public", "technicien"], "sites": ["casa"], "token": "demo-token-tech-casa", "telegram_id": 1001},
+    {"user_id": "resp_casa", "name": "Responsable flotte (fictif)", "groups": ["public", "technicien", "responsable"], "sites": ["casa", "rabat"], "token": "demo-token-resp-casa", "telegram_id": 1002},
+    {"user_id": "tech_rabat", "name": "Technicien Rabat (fictif)", "groups": ["public", "technicien"], "sites": ["rabat"], "token": "demo-token-tech-rabat", "telegram_id": 1003},
+    {"user_id": "guest", "name": "Invité (fictif)", "groups": ["public"], "sites": [], "token": "demo-token-guest", "telegram_id": 1004}
+  ]
+}

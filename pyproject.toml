@@ -1,0 +1,17 @@
+[project]
+name = "pneudoc"
+version = "1.0.0"
+description = "PneuDoc - assistant multimodal et agentique d'inspection des pneus (projet pédagogique, données fictives)"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn", "httpx", "python-multipart", "pydantic", "pymupdf", "pillow", "numpy", "scikit-learn", "PyYAML",
+                "langgraph", "langchain-core", "qdrant-client", "SQLAlchemy", "minio", "mcp", "python-telegram-bot", "reportlab"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pneudoc = ["prompts/*.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

@@ -1,0 +1,48 @@
+# Non testé dans l'environnement de génération (pas de Docker disponible) : à valider localement.
+# Le service `web` (Next.js) est le front recommandé ; `ui` (Streamlit) reste disponible.
+services:
+  api:
+    build: .
+    env_file: .env
+    environment: { PNEUDOC_DATA_DIR: /app/runtime, QDRANT_URL: "http://qdrant:6333" }
+    ports: ["8080:8080"]
+    volumes: ["runtime:/app/runtime"]
+    depends_on: [qdrant, postgres, minio]
+  ui:
+    build: .
+    command: streamlit run src/pneudoc/ui/app.py --server.port 8501 --server.address 0.0.0.0
+    environment: { PNEUDOC_API_URL: "http://api:8080" }
+    ports: ["8501:8501"]
+    depends_on: [api]
+  web:
+    build: ./web
+    environment: { PNEUDOC_API_URL: "http://api:8080" }
+    ports: ["3000:3000"]
+    depends_on: [api]
+  bot:
+    build: .
+    command: python -m pneudoc.bot.main
+    env_file: .env
+    depends_on: [api]
+  mcp-server:
+    build: .
+    command: python -m pneudoc.mcp_server.server
+    env_file: .env
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: ["qdrant:/qdrant/storage"]
+  postgres:
+    image: postgres:16
+    environment: { POSTGRES_USER: pneudoc, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-dev-only}", POSTGRES_DB: pneudoc }
+    volumes: ["pg:/var/lib/postgresql/data"]
+  minio:
+    image: minio/minio
+    command: server /data --console-address ":9001"
+    environment: { MINIO_ROOT_USER: "${MINIO_USER:-dev}", MINIO_ROOT_PASSWORD: "${MINIO_PASSWORD:-dev-only-change}" }
+    volumes: ["minio:/data"]
+  mlflow:
+    image: ghcr.io/mlflow/mlflow
+    command: mlflow server --host 0.0.0.0 --port 5000
+    ports: ["5000:5000"]
+volumes: { runtime: {}, qdrant: {}, pg: {}, minio: {} }

@@ -1,0 +1,46 @@
+{"ts": 1795994744.342, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1795994767.083, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1795995081.505, "event": "request", "user_id": "guest", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796032407.825, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796034482.811, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796034936.933, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796035225.296, "event": "request", "user_id": "tech_casa", "status": "abstain", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035246.573, "event": "request", "user_id": "tech_casa", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035275.565, "event": "request", "user_id": "resp_casa", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035282.685, "event": "request", "user_id": "guest", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035291.349, "event": "request", "user_id": "tech_rabat", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035415.019, "event": "request", "user_id": "tech_rabat", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035419.961, "event": "request", "user_id": "tech_rabat", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035448.262, "event": "request", "user_id": "tech_rabat", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035588.12, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796035644.908, "event": "request", "user_id": "tech_casa", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796035662.574, "event": "request", "user_id": "resp_casa", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796036993.093, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796037031.141, "event": "request", "user_id": "tech_casa", "status": "needs_clarification", "model_calls": 1, "mcp_calls": 0, "n_citations": 1}
+{"ts": 1796082782.991, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796082803.977, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796082804.059, "event": "fleet_history", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 2}
+{"ts": 1796082804.06, "event": "fleet_tickets", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 0}
+{"ts": 1796082804.062, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 2, "n_citations": 3}
+{"ts": 1796082804.135, "event": "fleet_history", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 2}
+{"ts": 1796082804.136, "event": "fleet_tickets", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 0}
+{"ts": 1796082804.138, "event": "request", "user_id": "tech_casa", "status": "awaiting_approval", "model_calls": 1, "mcp_calls": 2, "n_citations": 3}
+{"ts": 1796082810.391, "event": "fleet_history", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 2}
+{"ts": 1796082810.399, "event": "fleet_tickets", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 0}
+{"ts": 1796082810.48, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 3}
+{"ts": 1796082810.525, "event": "request", "user_id": "tech_casa", "status": "abstain", "model_calls": 0, "mcp_calls": 0, "n_citations": 0}
+{"ts": 1796082810.563, "event": "request", "user_id": "guest", "status": "blocked", "model_calls": 0, "mcp_calls": 1, "n_citations": 0}
+{"ts": 1796082850.333, "event": "fleet_history", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 2}
+{"ts": 1796082850.334, "event": "fleet_tickets", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 0}
+{"ts": 1796082850.337, "event": "request", "user_id": "tech_casa", "status": "awaiting_approval", "model_calls": 1, "mcp_calls": 2, "n_citations": 3}
+{"ts": 1796082850.37, "event": "ticket_created", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "ticket_id": "T-0970EFC3"}
+{"ts": 1796082850.371, "event": "approval", "user_id": "tech_casa", "status": "ticket_created"}
+{"ts": 1796082850.408, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796082850.442, "event": "request", "user_id": "tech_casa", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796083865.701, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796083883.724, "event": "index_built", "user_id": null, "documents": 40, "elements": 463, "embedder": "hashing-v1", "image_encoder": "caption-fallback"}
+{"ts": 1796084076.416, "event": "request", "user_id": "guest", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 2}
+{"ts": 1796084279.769, "event": "request", "user_id": "guest", "status": "answered", "model_calls": 1, "mcp_calls": 0, "n_citations": 1}
+{"ts": 1796084288.827, "event": "request", "user_id": "guest", "status": "blocked", "model_calls": 1, "mcp_calls": 1, "n_citations": 0}
+{"ts": 1796084299.77, "event": "fleet_tickets", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 1}
+{"ts": 1796084299.791, "event": "fleet_history", "user_id": "tech_casa", "equipment_id": "VH03-AVG", "n": 2}

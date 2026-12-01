@@ -1,0 +1,668 @@
+{
+ "synthetic": true,
+ "reference_date": "2026-11-27",
+ "photos": [
+  {
+   "file": "photo_00_A_clear.png",
+   "legibility": "clear",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 3023",
+   "condition_tags": [
+    "wear_edges"
+   ],
+   "family": "A",
+   "dot_week": 30,
+   "dot_year": 2023,
+   "age_years": 3.3
+  },
+  {
+   "file": "photo_01_B_clear.png",
+   "legibility": "clear",
+   "size_text": "385/65 R22.5 160K",
+   "dot_text": "DOT 8B3K 1718",
+   "condition_tags": [
+    "foreign_object"
+   ],
+   "family": "B",
+   "dot_week": 17,
+   "dot_year": 2018,
+   "age_years": 8.6
+  },
+  {
+   "file": "photo_02_A_clear.png",
+   "legibility": "clear",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 0522",
+   "condition_tags": [
+    "foreign_object",
+    "wear_center"
+   ],
+   "family": "A",
+   "dot_week": 5,
+   "dot_year": 2022,
+   "age_years": 4.8
+  },
+  {
+   "file": "photo_03_B_clear.png",
+   "legibility": "clear",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 0513",
+   "condition_tags": [
+    "foreign_object"
+   ],
+   "family": "B",
+   "dot_week": 5,
+   "dot_year": 2013,
+   "age_years": 13.8
+  },
+  {
+   "file": "photo_04_A_partial.png",
+   "legibility": "partial",
+   "size_text": "215/60 R16 95V",
+   "dot_text": "DOT 8B3K 04??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_05_B_clear.png",
+   "legibility": "clear",
+   "size_text": "385/65 R22.5 160K",
+   "dot_text": "DOT 8B3K 0522",
+   "condition_tags": [
+    "bulge",
+    "foreign_object"
+   ],
+   "family": "B",
+   "dot_week": 5,
+   "dot_year": 2022,
+   "age_years": 4.8
+  },
+  {
+   "file": "photo_06_A_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 0617",
+   "condition_tags": [
+    "cracks",
+    "wear_edges"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_07_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 1624",
+   "condition_tags": [
+    "cracks",
+    "normal"
+   ],
+   "family": "B",
+   "dot_week": 16,
+   "dot_year": 2024,
+   "age_years": 2.6
+  },
+  {
+   "file": "photo_08_A_clear.png",
+   "legibility": "clear",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 4421",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "A",
+   "dot_week": 44,
+   "dot_year": 2021,
+   "age_years": 5.1
+  },
+  {
+   "file": "photo_09_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 5015",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": 50,
+   "dot_year": 2015,
+   "age_years": 11.0
+  },
+  {
+   "file": "photo_10_A_clear.png",
+   "legibility": "clear",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 2716",
+   "condition_tags": [
+    "normal"
+   ],
+   "family": "A",
+   "dot_week": 27,
+   "dot_year": 2016,
+   "age_years": 10.4
+  },
+  {
+   "file": "photo_11_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 0216",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "B",
+   "dot_week": 2,
+   "dot_year": 2016,
+   "age_years": 10.9
+  },
+  {
+   "file": "photo_12_A_clear.png",
+   "legibility": "clear",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 1016",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": 10,
+   "dot_year": 2016,
+   "age_years": 10.7
+  },
+  {
+   "file": "photo_13_B_clear.png",
+   "legibility": "clear",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 1919",
+   "condition_tags": [
+    "normal",
+    "wear_edges"
+   ],
+   "family": "B",
+   "dot_week": 19,
+   "dot_year": 2019,
+   "age_years": 7.6
+  },
+  {
+   "file": "photo_14_A_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 3918",
+   "condition_tags": [
+    "wear_edges"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_15_B_clear.png",
+   "legibility": "clear",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 3122",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "B",
+   "dot_week": 31,
+   "dot_year": 2022,
+   "age_years": 4.3
+  },
+  {
+   "file": "photo_16_A_clear.png",
+   "legibility": "clear",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 1017",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "A",
+   "dot_week": 10,
+   "dot_year": 2017,
+   "age_years": 9.7
+  },
+  {
+   "file": "photo_17_B_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 1315",
+   "condition_tags": [
+    "bulge"
+   ],
+   "family": "B",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_18_A_clear.png",
+   "legibility": "clear",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 2520",
+   "condition_tags": [
+    "cracks",
+    "wear_center"
+   ],
+   "family": "A",
+   "dot_week": 25,
+   "dot_year": 2020,
+   "age_years": 6.4
+  },
+  {
+   "file": "photo_19_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 0321",
+   "condition_tags": [
+    "wear_edges"
+   ],
+   "family": "B",
+   "dot_week": 3,
+   "dot_year": 2021,
+   "age_years": 5.9
+  },
+  {
+   "file": "photo_20_A_partial.png",
+   "legibility": "partial",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 27??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_21_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 4714",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "B",
+   "dot_week": 47,
+   "dot_year": 2014,
+   "age_years": 12.0
+  },
+  {
+   "file": "photo_22_A_clear.png",
+   "legibility": "clear",
+   "size_text": "215/60 R16 95V",
+   "dot_text": "DOT 8B3K 1416",
+   "condition_tags": [
+    "bulge",
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": 14,
+   "dot_year": 2016,
+   "age_years": 10.7
+  },
+  {
+   "file": "photo_23_B_clear.png",
+   "legibility": "clear",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 1613",
+   "condition_tags": [
+    "normal",
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": 16,
+   "dot_year": 2013,
+   "age_years": 13.6
+  },
+  {
+   "file": "photo_24_A_clear.png",
+   "legibility": "clear",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 2415",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": 24,
+   "dot_year": 2015,
+   "age_years": 11.5
+  },
+  {
+   "file": "photo_25_B_partial.png",
+   "legibility": "partial",
+   "size_text": "385/65 R22.5 160K",
+   "dot_text": "DOT 8B3K 03??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_26_A_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 0222",
+   "condition_tags": [
+    "bulge",
+    "wear_center"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_27_B_clear.png",
+   "legibility": "clear",
+   "size_text": "385/65 R22.5 160K",
+   "dot_text": "DOT 8B3K 0914",
+   "condition_tags": [
+    "normal"
+   ],
+   "family": "B",
+   "dot_week": 9,
+   "dot_year": 2014,
+   "age_years": 12.8
+  },
+  {
+   "file": "photo_28_A_clear.png",
+   "legibility": "clear",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 0324",
+   "condition_tags": [
+    "bulge"
+   ],
+   "family": "A",
+   "dot_week": 3,
+   "dot_year": 2024,
+   "age_years": 2.9
+  },
+  {
+   "file": "photo_29_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 0623",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": 6,
+   "dot_year": 2023,
+   "age_years": 3.8
+  },
+  {
+   "file": "photo_30_A_partial.png",
+   "legibility": "partial",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 51??",
+   "condition_tags": [
+    "foreign_object"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_31_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 4319",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": 43,
+   "dot_year": 2019,
+   "age_years": 7.1
+  },
+  {
+   "file": "photo_32_A_clear.png",
+   "legibility": "clear",
+   "size_text": "215/60 R16 95V",
+   "dot_text": "DOT 8B3K 0623",
+   "condition_tags": [
+    "normal"
+   ],
+   "family": "A",
+   "dot_week": 6,
+   "dot_year": 2023,
+   "age_years": 3.8
+  },
+  {
+   "file": "photo_33_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 2219",
+   "condition_tags": [
+    "bulge"
+   ],
+   "family": "B",
+   "dot_week": 22,
+   "dot_year": 2019,
+   "age_years": 7.5
+  },
+  {
+   "file": "photo_34_A_clear.png",
+   "legibility": "clear",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 3021",
+   "condition_tags": [
+    "normal"
+   ],
+   "family": "A",
+   "dot_week": 30,
+   "dot_year": 2021,
+   "age_years": 5.3
+  },
+  {
+   "file": "photo_35_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 3914",
+   "condition_tags": [
+    "foreign_object",
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": 39,
+   "dot_year": 2014,
+   "age_years": 12.2
+  },
+  {
+   "file": "photo_36_A_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "225/45 R17 94W",
+   "dot_text": "DOT 8B3K 5022",
+   "condition_tags": [
+    "bulge"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_37_B_clear.png",
+   "legibility": "clear",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 0118",
+   "condition_tags": [
+    "bulge",
+    "wear_edges"
+   ],
+   "family": "B",
+   "dot_week": 1,
+   "dot_year": 2018,
+   "age_years": 8.9
+  },
+  {
+   "file": "photo_38_A_partial.png",
+   "legibility": "partial",
+   "size_text": "215/60 R16 95V",
+   "dot_text": "DOT 8B3K 11??",
+   "condition_tags": [
+    "wear_edges"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_39_B_partial.png",
+   "legibility": "partial",
+   "size_text": "295/80 R22.5 152/148M",
+   "dot_text": "DOT 8B3K 16??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "B",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_40_A_clear.png",
+   "legibility": "clear",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 2825",
+   "condition_tags": [
+    "foreign_object"
+   ],
+   "family": "A",
+   "dot_week": 28,
+   "dot_year": 2025,
+   "age_years": 1.4
+  },
+  {
+   "file": "photo_41_B_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "385/65 R22.5 160K",
+   "dot_text": "DOT 8B3K 1419",
+   "condition_tags": [
+    "wear_center"
+   ],
+   "family": "B",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_42_A_clear.png",
+   "legibility": "clear",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 0915",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": 9,
+   "dot_year": 2015,
+   "age_years": 11.8
+  },
+  {
+   "file": "photo_43_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 0517",
+   "condition_tags": [
+    "cracks",
+    "foreign_object"
+   ],
+   "family": "B",
+   "dot_week": 5,
+   "dot_year": 2017,
+   "age_years": 9.8
+  },
+  {
+   "file": "photo_44_A_partial.png",
+   "legibility": "partial",
+   "size_text": "215/60 R16 95V",
+   "dot_text": "DOT 8B3K 14??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_45_B_clear.png",
+   "legibility": "clear",
+   "size_text": "13.6 R24 140A8",
+   "dot_text": "DOT 8B3K 2124",
+   "condition_tags": [
+    "foreign_object"
+   ],
+   "family": "B",
+   "dot_week": 21,
+   "dot_year": 2024,
+   "age_years": 2.5
+  },
+  {
+   "file": "photo_46_A_unreadable.png",
+   "legibility": "unreadable",
+   "size_text": "205/55 R16 91V",
+   "dot_text": "DOT 8B3K 0513",
+   "condition_tags": [
+    "wear_edges"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_47_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 4617",
+   "condition_tags": [
+    "cracks"
+   ],
+   "family": "B",
+   "dot_week": 46,
+   "dot_year": 2017,
+   "age_years": 9.0
+  },
+  {
+   "file": "photo_48_A_partial.png",
+   "legibility": "partial",
+   "size_text": "195/65 R15 91H",
+   "dot_text": "DOT 8B3K 09??",
+   "condition_tags": [
+    "wear_one_side"
+   ],
+   "family": "A",
+   "dot_week": null,
+   "dot_year": null,
+   "age_years": null
+  },
+  {
+   "file": "photo_49_B_clear.png",
+   "legibility": "clear",
+   "size_text": "315/80 R22.5 156/150L",
+   "dot_text": "DOT 8B3K 1025",
+   "condition_tags": [
+    "normal"
+   ],
+   "family": "B",
+   "dot_week": 10,
+   "dot_year": 2025,
+   "age_years": 1.7
+  }
+ ]
+}

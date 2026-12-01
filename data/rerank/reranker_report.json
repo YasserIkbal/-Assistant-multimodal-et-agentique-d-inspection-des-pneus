@@ -1,0 +1,71 @@
+{
+ "seed": 7,
+ "dataset": {
+  "questions": 984,
+  "skipped_no_positive_in_pool": 107,
+  "triples_train": 528,
+  "triples_val": 109,
+  "triples_test": 240,
+  "triples_total": 877
+ },
+ "reranker_version": "adapted-feature-v1-d22178fb",
+ "C": 0.01,
+ "split": {
+  "train_q": 612,
+  "val_q": 121,
+  "test_q": 251
+ },
+ "results": {
+  "sans_reranker": {
+   "ndcg@5": 0.6820553500151982,
+   "mrr@10": 0.7643631821918675,
+   "n": 251,
+   "ndcg@5_ci95": [
+    0.6330513746386005,
+    0.7321271019767063
+   ],
+   "mrr@10_ci95": [
+    0.7173069626256878,
+    0.8093514829570606
+   ]
+  },
+  "reranker_origine": {
+   "ndcg@5": 0.6858938141577602,
+   "mrr@10": 0.7327230759501676,
+   "n": 251,
+   "delta_ndcg@5_vs_sans": 0.003838464142561848,
+   "delta_ci95": [
+    -0.026573862425697994,
+    0.036085664302547345
+   ],
+   "ndcg@5_ci95": [
+    0.6338808953654634,
+    0.7358485970560252
+   ],
+   "mrr@10_ci95": [
+    0.6812891291974957,
+    0.780463858850313
+   ]
+  },
+  "reranker_adapte": {
+   "ndcg@5": 0.8103338601092844,
+   "mrr@10": 0.8408129387213054,
+   "n": 251,
+   "delta_ndcg@5_vs_sans": 0.1282785100940862,
+   "delta_ci95": [
+    0.0969277867976297,
+    0.1615015242390274
+   ],
+   "ndcg@5_ci95": [
+    0.7659327925190823,
+    0.8513080494444113
+   ],
+   "mrr@10_ci95": [
+    0.7993565420856258,
+    0.8792164674634795
+   ]
+  }
+ },
+ "duration_s": 38.7,
+ "note": "Embeddings de repli 'hashing' et corpus synthétique : résultats indicatifs, non généralisables."
+}

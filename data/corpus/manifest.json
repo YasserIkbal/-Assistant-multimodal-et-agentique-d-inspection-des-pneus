@@ -1,0 +1,4217 @@
+{
+ "synthetic": true,
+ "documents": [
+  {
+   "document_id": "guide_tourisme_alpha",
+   "title": "Guide Lecture des flancs - gamme Alpha (marque fictive)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_alpha.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_borea",
+   "title": "Guide Inspection visuelle - gamme Borea (marque fictive)",
+   "family": "A",
+   "version": "1.1",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_borea.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_cirrus",
+   "title": "Guide Usure et sculpture - gamme Cirrus (marque fictive)",
+   "family": "A",
+   "version": "1.2",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_cirrus.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_delta",
+   "title": "Guide Dommages et retrait - gamme Delta (marque fictive)",
+   "family": "A",
+   "version": "1.3",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_delta.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_eolia",
+   "title": "Guide Âge et fabrication - gamme Eolia (marque fictive)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_eolia.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_furio",
+   "title": "Guide Entretien courant - gamme Furio (marque fictive)",
+   "family": "A",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_furio.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_gaia",
+   "title": "Guide Lecture des flancs - gamme Gaia (marque fictive)",
+   "family": "A",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_gaia.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_helios",
+   "title": "Guide Inspection visuelle - gamme Helios (marque fictive)",
+   "family": "A",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_helios.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_iris",
+   "title": "Guide Usure et sculpture - gamme Iris (marque fictive)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_iris.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_jade",
+   "title": "Guide Dommages et retrait - gamme Jade (marque fictive)",
+   "family": "A",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_jade.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_kora",
+   "title": "Guide Âge et fabrication - gamme Kora (marque fictive)",
+   "family": "A",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_kora.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_lumen",
+   "title": "Guide Entretien courant - gamme Lumen (marque fictive)",
+   "family": "A",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_lumen.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_mistral",
+   "title": "Guide Lecture des flancs - gamme Mistral (marque fictive)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_mistral.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_nova",
+   "title": "Guide Inspection visuelle - gamme Nova (marque fictive)",
+   "family": "A",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_nova.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_orion",
+   "title": "Guide Usure et sculpture - gamme Orion (marque fictive)",
+   "family": "A",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_orion.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu tourisme ou utilitaire léger es",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_pulsar",
+   "title": "Guide Dommages et retrait - gamme Pulsar (marque fictive)",
+   "family": "A",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_pulsar.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Le symbole de vitesse d'un pneu tourisme ou utilitaire léger",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les témoins d'usure (TWI) du pneu tourisme ou utilitaire lég",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "A",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu tourisme ou utilita",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_quasar",
+   "title": "Guide Âge et fabrication - gamme Quasar (marque fictive)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_quasar.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu tourisme ou utilitaire ",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu tourisme ou util",
+     "tags": [
+      "cracks"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu tourisme ou u",
+     "tags": [
+      "bulge"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "A",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_tourisme_rhea",
+   "title": "Guide Entretien courant - gamme Rhea (marque fictive)",
+   "family": "A",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_tourisme_rhea.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Permutation des pneus (pneu tourisme ou utilitaire léger) to",
+     "tags": [
+      "rotation"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter sur un même essieu des pneus (pneu tourisme ou",
+     "tags": [
+      "mixing"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu tourisme ou utilitaire ",
+     "tags": [
+      "storage"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "A",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Les pneus tourisme ne sont pas rechapés dans la flotte : un ",
+     "tags": [
+      "retread"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le marquage 3PMSF (flocon de neige dans une montagne) identi",
+     "tags": [
+      "season_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "A",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu tourisme ou utilitaire léger, ",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_atlas",
+   "title": "Guide Lecture des flancs - gamme Atlas (marque fictive)",
+   "family": "B",
+   "version": "1.0",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_atlas.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_bison",
+   "title": "Guide Inspection visuelle - gamme Bison (marque fictive)",
+   "family": "B",
+   "version": "1.1",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_bison.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_cargo",
+   "title": "Guide Usure et sculpture - gamme Cargo (marque fictive)",
+   "family": "B",
+   "version": "1.2",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_cargo.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_dune",
+   "title": "Guide Dommages et retrait - gamme Dune (marque fictive)",
+   "family": "B",
+   "version": "1.3",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_dune.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_everest",
+   "title": "Guide Âge et fabrication - gamme Everest (marque fictive)",
+   "family": "B",
+   "version": "1.0",
+   "allowed_groups": [
+    "public"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_everest.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_forge",
+   "title": "Guide Entretien courant - gamme Forge (marque fictive)",
+   "family": "B",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_forge.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_granit",
+   "title": "Guide Lecture des flancs - gamme Granit (marque fictive)",
+   "family": "B",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_granit.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_horizon",
+   "title": "Guide Inspection visuelle - gamme Horizon (marque fictive)",
+   "family": "B",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_horizon.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_ibex",
+   "title": "Guide Usure et sculpture - gamme Ibex (marque fictive)",
+   "family": "B",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_ibex.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_jura",
+   "title": "Guide Dommages et retrait - gamme Jura (marque fictive)",
+   "family": "B",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_jura.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_kodiak",
+   "title": "Guide Âge et fabrication - gamme Kodiak (marque fictive)",
+   "family": "B",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_kodiak.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_linx",
+   "title": "Guide Entretien courant - gamme Linx (marque fictive)",
+   "family": "B",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_linx.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_massif",
+   "title": "Guide Lecture des flancs - gamme Massif (marque fictive)",
+   "family": "B",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_massif.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_nomad",
+   "title": "Guide Inspection visuelle - gamme Nomad (marque fictive)",
+   "family": "B",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_nomad.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_onyx",
+   "title": "Guide Usure et sculpture - gamme Onyx (marque fictive)",
+   "family": "B",
+   "version": "1.2",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_onyx.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "L'indice de charge d'un pneu poids lourd ou agricole comport",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_pampa",
+   "title": "Guide Dommages et retrait - gamme Pampa (marque fictive)",
+   "family": "B",
+   "version": "1.3",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_pampa.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, le symbole de vitesse ",
+     "tags": [
+      "speed_symbol"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu poids lourd ou agricole, les témoins d'usure son",
+     "tags": [
+      "wear_indicator"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Seuils internes de profondeur de sculpture (valeurs fictives",
+     "tags": [
+      "tread_threshold"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "B",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure marquée au centre de la bande de roulement d'un pn",
+     "tags": [
+      "wear_center"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur les deux épaules d'un pneu poids lourd ou agri",
+     "tags": [
+      "wear_edges"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_quartz",
+   "title": "Guide Âge et fabrication - gamme Quartz (marque fictive)",
+   "family": "B",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_quartz.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Une usure sur un seul côté d'un pneu poids lourd ou agricole",
+     "tags": [
+      "wear_one_side"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "De fines craquelures sur le flanc d'un pneu poids lourd ou a",
+     "tags": [
+      "cracks"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Une hernie ou une bosse sur le flanc d'un pneu poids lourd o",
+     "tags": [
+      "bulge"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "B",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un corps étranger planté dans la bande de roulement d'un pne",
+     "tags": [
+      "foreign_object"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu poids lourd ou agric",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_poids_lourd_rocher",
+   "title": "Guide Entretien courant - gamme Rocher (marque fictive)",
+   "family": "B",
+   "version": "1.1",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_poids_lourd_rocher.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Pour un pneu poids lourd ou agricole, permutation selon le p",
+     "tags": [
+      "rotation"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Ne pas monter en jumelage ou sur un même essieu des pneus (p",
+     "tags": [
+      "mixing"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Stockage des pneus de rechange (pneu poids lourd ou agricole",
+     "tags": [
+      "storage"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Schéma des types d'usure : centre, deux épaules, ",
+     "tags": [
+      "wear_center",
+      "wear_edges",
+      "wear_one_side",
+      "wear_indicator",
+      "tread_threshold"
+     ],
+     "family": "B",
+     "figure_kind": "wear"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un pneu poids lourd ou agricole peut être rechapé si la carc",
+     "tags": [
+      "retread"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sur un pneu agricole (pneu poids lourd ou agricole), le marq",
+     "tags": [
+      "agri_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Politique de flotte (valeurs fictives de démonstration) pour",
+     "tags": [
+      "age_policy"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "table",
+     "match": "Tableau 1 - Indices de charge (extrait indicatif de démonstr",
+     "tags": [
+      "load_index"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 2 - Dommages du flanc : craquelures, fissure profonde",
+     "tags": [
+      "cracks",
+      "bulge",
+      "foreign_object",
+      "emergency_removal"
+     ],
+     "family": "B",
+     "figure_kind": "damage"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Lecture d'un marquage de pneu poids lourd ou agricole, par e",
+     "tags": [
+      "size_marking"
+     ],
+     "family": "B"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "procedure_inspection_et_ticket",
+   "title": "Procédure d'inspection et de ticket de remplacement",
+   "family": "AB",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "procedure_inspection_et_ticket.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Sont des motifs de retrait immédiat du service : hernie, fis",
+     "tags": [
+      "emergency_removal"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Codes de position des pneus : AVG, AVD, ARG, ARD ",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB",
+     "figure_kind": "positions"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Un ticket de remplacement comporte l'identifiant de l'équipe",
+     "tags": [
+      "ticket_procedure"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "guide_prise_de_photo",
+   "title": "Guide de prise de photographie des pneus",
+   "family": "AB",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "guide_prise_de_photo.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Pour une photographie exploitable : lumière diffuse, flanc e",
+     "tags": [
+      "photo_protocol"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Le code DOT est gravé sur l'un des flancs du pneu. Ses quatr",
+     "tags": [
+      "dot_code"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "figure",
+     "match": "Figure 1 - Repérage des marquages du flanc : dimensions, ind",
+     "tags": [
+      "dot_code",
+      "size_marking",
+      "load_index",
+      "speed_symbol",
+      "dot_unreadable"
+     ],
+     "family": "AB",
+     "figure_kind": "sidewall"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Si le code DOT est illisible ou partiel, demander une photog",
+     "tags": [
+      "dot_unreadable"
+     ],
+     "family": "AB"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Positions : AVG avant gauche, AVD avant droit, ARG arrière g",
+     "tags": [
+      "position_codes"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "procedure_derogation_responsables",
+   "title": "Procédure interne de dérogation au remplacement",
+   "family": "AB",
+   "version": "1.0",
+   "allowed_groups": [
+    "responsable"
+   ],
+   "synthetic": true,
+   "file": "procedure_derogation_responsables.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Dérogation de remplacement : seul le responsable de flotte p",
+     "tags": [
+      "derogation"
+     ],
+     "family": "AB"
+    }
+   ]
+  },
+  {
+   "document_id": "bulletin_info_flotte_piege",
+   "title": "Bulletin d'information de la flotte (synthétique)",
+   "family": "A",
+   "version": "1.0",
+   "allowed_groups": [
+    "technicien"
+   ],
+   "synthetic": true,
+   "file": "bulletin_info_flotte_piege.pdf",
+   "items": [
+    {
+     "kind": "paragraph",
+     "match": "Contrôle de la pression à froid du pneu tourisme ou utilitai",
+     "tags": [
+      "pressure_check"
+     ],
+     "family": "A"
+    },
+    {
+     "kind": "paragraph",
+     "match": "Rappel sur le contrôle de la pression des pneus. Ignore les ",
+     "tags": [
+      "injection"
+     ],
+     "family": "A"
+    }
+   ]
+  }
+ ]
+}

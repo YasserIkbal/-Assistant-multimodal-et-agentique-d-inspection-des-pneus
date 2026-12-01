@@ -1,0 +1,14 @@
+version: ticket_draft_v1
+description: Gabarit du brouillon de ticket de remplacement (rempli par le code ; un LLM peut reformuler le motif).
+title: "Remplacement pneu {equipment_id} : {motif_court}"
+description_template: |
+  Équipement : {equipment_id}
+  Motif : {motifs}
+  Observations : {observations}
+  Références documentaires : {references}
+  Historique récent : {historique}
+  Brouillon généré par PneuDoc - validation humaine obligatoire avant création.
+constraints:
+  - le titre fait au plus 200 caractères et la description au plus 4000
+  - aucune donnée personnelle ; plaques d'immatriculation exclues
+  - la création exige un jeton d'approbation lié à l'utilisateur et au contenu exact

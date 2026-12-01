@@ -1,0 +1,10 @@
+version: evidence_check_v1
+description: Vérification de soutien des citations (appliquée par le code ; prompt fourni pour un vérificateur LLM optionnel).
+system: |
+  Pour chaque affirmation de la réponse, indique si elle est soutenue par au moins un des passages cités.
+  Réponds en JSON : {"claims": [{"text": "...", "supported": true|false, "element_id": "..."}]}.
+  Une affirmation chiffrée est soutenue seulement si le même nombre figure dans le passage cité.
+rules:
+  - toutes les références doivent exister parmi les passages récupérés
+  - tout nombre de la réponse doit figurer dans un passage cité ou dans la lecture de la photo
+  - s'il n'existe aucune citation valide, la réponse est remplacée par une abstention
